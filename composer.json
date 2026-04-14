@@ -1,0 +1,15 @@
+{
+    "name": "bsit3a/lab11",
+    "description": "Lab 11 starter project",
+    "type": "project",
+    "require": {
+        "algolia/algoliasearch-client-php": "^4.41"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
